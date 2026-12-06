@@ -39,9 +39,10 @@ COL = {
 
 LENGTH_ORDER = ["Short", "Medium", "Long", "Extra Long"]
 
-# A CONFIRMER avec la documentation des organisateurs : seuils (en tokens)
-# qui définissent les classes de longueur du CSV. Valeurs provisoires.
-LENGTH_MAX_TOKENS = {"Short": 300, "Medium": 1000, "Long": 4000}  # au-delà : Extra Long
+# Colonne "Query Length" du CSV : Short=300, Medium=1000, Long=1500, Extra Long=2000.
+# Un prompt est rangé dans la plus petite classe qui le contient (arrondi au-dessus),
+# ce qui est prudent : l'énergie estimée n'est jamais sous-évaluée.
+LENGTH_MAX_TOKENS = {"Short": 300, "Medium": 1000, "Long": 1500}  # au-delà : Extra Long
 
 OBJECTIVES = {"energy": "energy_wh", "carbon": "carbon_g", "water": "water_ml"}
 
@@ -207,7 +208,11 @@ class Catalog:
     def __init__(self, csv_path: str):
         cols = [COL[k] for k in ("model", "company", "length", "energy", "carbon",
                                  "water", "quality", "speed")]
-        df = pd.read_csv(csv_path, usecols=cols)
+        df = pd.read_csv(csv_path, usecols=cols, low_memory=False)
+        # Certaines cellules contiennent des nombres avec séparateur ("1,079") : on nettoie.
+        for k in ("energy", "carbon", "water", "quality", "speed"):
+            df[COL[k]] = pd.to_numeric(
+                df[COL[k]].astype(str).str.replace(",", "", regex=False), errors="coerce")
         g = df.groupby([COL["model"], COL["length"]], as_index=False).agg(
             company=(COL["company"], "first"),
             energy_wh=(COL["energy"], "mean"),
