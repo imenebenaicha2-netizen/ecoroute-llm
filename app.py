@@ -101,8 +101,8 @@ with st.sidebar:
   nb_req = st.number_input("Requêtes par jour", 1, 1_000_000, 1000, step=100)
   lancer = st.button("Optimiser", type="primary", use_container_width=True)
 
-tab_analyse, tab_methodo = st.tabs(
-    ["📊 Analyse & Optimisation", "📘 Méthodologie"]
+tab_analyse, tab_methodo, tab_rag = st.tabs(
+    ["📊 Analyse & Optimisation", "📘 Méthodologie", "Assistant RAG"]
 )
 
 # ---------------------------------------------------------------------------
@@ -273,3 +273,68 @@ with tab_methodo:
         "Mode démo actif : les résultats chiffrés sont actuellement simulés en"
         " attendant l'intégration des modules de routage et de compression."
     )
+
+
+
+
+import streamlit as st
+import plotly.graph_objects as go
+from rag_module import EcoRAG
+
+from pathlib import Path
+
+BASE = Path(__file__).parent          # le dossier où se trouve app.py
+DATASET = BASE / "dataset" / "master_environmental_dataset (2).csv"
+QA_FILE = BASE / "qa_knowledge_base.csv"
+
+@st.cache_resource            # charge le dataset une seule fois, pas à chaque clic
+def load_rag():
+    return EcoRAG(str(DATASET), qa_path=str(QA_FILE))
+
+rag = load_rag()
+with tab_rag:
+    st.header("Assistant EcoRoute")
+    question = st.text_input("Posez votre question",
+                            placeholder="Quel modèle pour traduire un long document ?")
+    extra = st.text_area("Contexte long (optionnel)",
+                        placeholder="Collez ici des documents ou un historique de conversation…")
+    if question:
+        res = rag.answer(question, extra_context=extra)
+        st.write(res["answer"])
+
+        if res["mode"] == "rag":
+            c1, c2, c3 = st.columns(3)
+            c1.metric("Modèle recommandé", res["route"]["model"])
+            if res["energy_saved_pct"] is not None:
+                c2.metric("Énergie économisée", f'{res["energy_saved_pct"]} %')
+            c3.metric("Tokens économisés", f'{res["tokens"]["saved_pct"]} %')
+
+            imp, base = res["impact"], res["baseline"]
+            if imp and base:
+                from plotly.subplots import make_subplots
+                labels = {"energy": "Énergie (Wh)", "water": "Eau (mL)", "co2": "Carbone (gCO2e)"}
+                keys = [k for k in labels if imp.get(k) is not None and base.get(k) is not None]
+                fig = make_subplots(rows=1, cols=len(keys), subplot_titles=[labels[k] for k in keys])
+                for i, k in enumerate(keys, start=1):
+                    fig.add_bar(x=[res["route"]["model"], "Référence"],
+                                y=[imp[k], base[k]],
+                                marker_color=["#1f9e6e", "#9aa5b1"],
+                                text=[f"{imp[k]:.3g}", f"{base[k]:.3g}"],
+                                textposition="outside", showlegend=False, row=1, col=i)
+                fig.update_yaxes(rangemode="tozero")
+                fig.update_layout(title=f'Impact par requête : {res["route"]["model"]} vs {base["model"]}')
+                st.plotly_chart(fig, use_container_width=True)
+
+                
+            with st.expander("Lignes du dataset utilisées"):
+                for h in res["sources"]:
+                    st.write(h["data"].get(rag.cols["model"]), "(score", round(h["score"], 2), ")")
+
+
+from greenprompt_core import compress_prompt
+
+res = rag.answer(
+    question,
+    compress_fn=lambda p: {"compressed_prompt":
+        compress_prompt(p, target_ratio=0.6, query=question)["compressed_text"]},
+)

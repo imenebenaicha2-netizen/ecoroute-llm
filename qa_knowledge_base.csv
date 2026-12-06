@@ -1,0 +1,402 @@
+category,question,answer,source
+mesure,Quelle est la consommation de l'energie de Claude 3 Haiku par requete ?,Claude 3 Haiku : 1.79455 Wh par requete.,Claude 3 Haiku
+mesure,Quelle est la consommation de l'eau de Claude 3 Haiku par requete ?,Claude 3 Haiku : 8.74009 mL par requete.,Claude 3 Haiku
+mesure,Quelle est la consommation de le carbone de Claude 3 Haiku par requete ?,Claude 3 Haiku : 0.569793 gCO2e par requete.,Claude 3 Haiku
+usage,Pour quel niveau de complexite utiliser Claude 3 Haiku ?,Claude 3 Haiku correspond au Niveau 1.,Claude 3 Haiku
+mesure,Quelle est la consommation de l'energie de Claude 3 Opus par requete ?,Claude 3 Opus : 8.94383 Wh par requete.,Claude 3 Opus
+mesure,Quelle est la consommation de l'eau de Claude 3 Opus par requete ?,Claude 3 Opus : 36.9003 mL par requete.,Claude 3 Opus
+mesure,Quelle est la consommation de le carbone de Claude 3 Opus par requete ?,Claude 3 Opus : 3.12596 gCO2e par requete.,Claude 3 Opus
+usage,Pour quel niveau de complexite utiliser Claude 3 Opus ?,Claude 3 Opus correspond au Niveau 1.,Claude 3 Opus
+qualite,Quel est le score MMLU de Claude 3 Opus ?,Claude 3 Opus : MMLU = 70.,Claude 3 Opus
+mesure,Quelle est la consommation de l'energie de Claude 3.5 Haiku par requete ?,Claude 3.5 Haiku : 4.42257 Wh par requete.,Claude 3.5 Haiku
+mesure,Quelle est la consommation de l'eau de Claude 3.5 Haiku par requete ?,Claude 3.5 Haiku : 20.992 mL par requete.,Claude 3.5 Haiku
+mesure,Quelle est la consommation de le carbone de Claude 3.5 Haiku par requete ?,Claude 3.5 Haiku : 1.42775 gCO2e par requete.,Claude 3.5 Haiku
+usage,Pour quel niveau de complexite utiliser Claude 3.5 Haiku ?,Claude 3.5 Haiku correspond au Niveau 1.,Claude 3.5 Haiku
+qualite,Quel est le score MMLU de Claude 3.5 Haiku ?,Claude 3.5 Haiku : MMLU = 63.,Claude 3.5 Haiku
+mesure,Quelle est la consommation de l'energie de Claude 3.5 Sonnet (Oct) par requete ?,Claude 3.5 Sonnet (Oct) : 3.78545 Wh par requete.,Claude 3.5 Sonnet (Oct)
+mesure,Quelle est la consommation de l'eau de Claude 3.5 Sonnet (Oct) par requete ?,Claude 3.5 Sonnet (Oct) : 13.5238 mL par requete.,Claude 3.5 Sonnet (Oct)
+mesure,Quelle est la consommation de le carbone de Claude 3.5 Sonnet (Oct) par requete ?,Claude 3.5 Sonnet (Oct) : 1.41304 gCO2e par requete.,Claude 3.5 Sonnet (Oct)
+usage,Pour quel niveau de complexite utiliser Claude 3.5 Sonnet (Oct) ?,Claude 3.5 Sonnet (Oct) correspond au Niveau 2.,Claude 3.5 Sonnet (Oct)
+qualite,Quel est le score MMLU de Claude 3.5 Sonnet (Oct) ?,Claude 3.5 Sonnet (Oct) : MMLU = 77.,Claude 3.5 Sonnet (Oct)
+mesure,Quelle est la consommation de l'energie de Claude 3.7 Sonnet par requete ?,Claude 3.7 Sonnet : 3.22408 Wh par requete.,Claude 3.7 Sonnet
+mesure,Quelle est la consommation de l'eau de Claude 3.7 Sonnet par requete ?,Claude 3.7 Sonnet : 13.4302 mL par requete.,Claude 3.7 Sonnet
+mesure,Quelle est la consommation de le carbone de Claude 3.7 Sonnet par requete ?,Claude 3.7 Sonnet : 1.12133 gCO2e par requete.,Claude 3.7 Sonnet
+usage,Pour quel niveau de complexite utiliser Claude 3.7 Sonnet ?,Claude 3.7 Sonnet correspond au Niveau 3.,Claude 3.7 Sonnet
+qualite,Quel est le score MMLU de Claude 3.7 Sonnet ?,Claude 3.7 Sonnet : MMLU = 84.,Claude 3.7 Sonnet
+mesure,Quelle est la consommation de l'energie de Claude 4 Opus par requete ?,Claude 4 Opus : 7.98331 Wh par requete.,Claude 4 Opus
+mesure,Quelle est la consommation de l'eau de Claude 4 Opus par requete ?,Claude 4 Opus : 40.9429 mL par requete.,Claude 4 Opus
+mesure,Quelle est la consommation de le carbone de Claude 4 Opus par requete ?,Claude 4 Opus : 2.44622 gCO2e par requete.,Claude 4 Opus
+usage,Pour quel niveau de complexite utiliser Claude 4 Opus ?,Claude 4 Opus correspond au Niveau 3.,Claude 4 Opus
+qualite,Quel est le score MMLU de Claude 4 Opus ?,Claude 4 Opus : MMLU = 87.,Claude 4 Opus
+mesure,Quelle est la consommation de l'energie de Claude 4 Sonnet par requete ?,Claude 4 Sonnet : 6.47268 Wh par requete.,Claude 4 Sonnet
+mesure,Quelle est la consommation de l'eau de Claude 4 Sonnet par requete ?,Claude 4 Sonnet : 33.1292 mL par requete.,Claude 4 Sonnet
+mesure,Quelle est la consommation de le carbone de Claude 4 Sonnet par requete ?,Claude 4 Sonnet : 1.98619 gCO2e par requete.,Claude 4 Sonnet
+usage,Pour quel niveau de complexite utiliser Claude 4 Sonnet ?,Claude 4 Sonnet correspond au Niveau 3.,Claude 4 Sonnet
+qualite,Quel est le score MMLU de Claude 4 Sonnet ?,Claude 4 Sonnet : MMLU = 84.,Claude 4 Sonnet
+mesure,Quelle est la consommation de l'energie de Claude 4.1 Opus par requete ?,Claude 4.1 Opus : 8.77986 Wh par requete.,Claude 4.1 Opus
+mesure,Quelle est la consommation de l'eau de Claude 4.1 Opus par requete ?,Claude 4.1 Opus : 46.3392 mL par requete.,Claude 4.1 Opus
+mesure,Quelle est la consommation de le carbone de Claude 4.1 Opus par requete ?,Claude 4.1 Opus : 2.63396 gCO2e par requete.,Claude 4.1 Opus
+usage,Pour quel niveau de complexite utiliser Claude 4.1 Opus ?,Claude 4.1 Opus correspond au Niveau 3.,Claude 4.1 Opus
+qualite,Quel est le score MMLU de Claude 4.1 Opus ?,Claude 4.1 Opus : MMLU = 88.,Claude 4.1 Opus
+mesure,Quelle est la consommation de l'energie de Claude 4.5 Haiku par requete ?,Claude 4.5 Haiku : 6.10142 Wh par requete.,Claude 4.5 Haiku
+mesure,Quelle est la consommation de l'eau de Claude 4.5 Haiku par requete ?,Claude 4.5 Haiku : 32.2027 mL par requete.,Claude 4.5 Haiku
+mesure,Quelle est la consommation de le carbone de Claude 4.5 Haiku par requete ?,Claude 4.5 Haiku : 1.83043 gCO2e par requete.,Claude 4.5 Haiku
+usage,Pour quel niveau de complexite utiliser Claude 4.5 Haiku ?,Claude 4.5 Haiku correspond au Niveau 2.,Claude 4.5 Haiku
+qualite,Quel est le score MMLU de Claude 4.5 Haiku ?,Claude 4.5 Haiku : MMLU = 76.,Claude 4.5 Haiku
+mesure,Quelle est la consommation de l'energie de Claude 4.5 Sonnet par requete ?,Claude 4.5 Sonnet : 8.62928 Wh par requete.,Claude 4.5 Sonnet
+mesure,Quelle est la consommation de l'eau de Claude 4.5 Sonnet par requete ?,Claude 4.5 Sonnet : 45.5444 mL par requete.,Claude 4.5 Sonnet
+mesure,Quelle est la consommation de le carbone de Claude 4.5 Sonnet par requete ?,Claude 4.5 Sonnet : 2.58878 gCO2e par requete.,Claude 4.5 Sonnet
+usage,Pour quel niveau de complexite utiliser Claude 4.5 Sonnet ?,Claude 4.5 Sonnet correspond au Niveau 3.,Claude 4.5 Sonnet
+qualite,Quel est le score MMLU de Claude 4.5 Sonnet ?,Claude 4.5 Sonnet : MMLU = 88.,Claude 4.5 Sonnet
+mesure,Quelle est la consommation de l'energie de DeepSeek R1 (Azure) par requete ?,DeepSeek R1 (Azure) : 8.10835 Wh par requete.,DeepSeek R1 (Azure)
+mesure,Quelle est la consommation de l'eau de DeepSeek R1 (Azure) par requete ?,DeepSeek R1 (Azure) : 36.1325 mL par requete.,DeepSeek R1 (Azure)
+mesure,Quelle est la consommation de le carbone de DeepSeek R1 (Azure) par requete ?,DeepSeek R1 (Azure) : 2.77073 gCO2e par requete.,DeepSeek R1 (Azure)
+usage,Pour quel niveau de complexite utiliser DeepSeek R1 (Azure) ?,DeepSeek R1 (Azure) correspond au Niveau 3.,DeepSeek R1 (Azure)
+qualite,Quel est le score MMLU de DeepSeek R1 (Azure) ?,DeepSeek R1 (Azure) : MMLU = 85.,DeepSeek R1 (Azure)
+mesure,Quelle est la consommation de l'energie de DeepSeek R1 (DeepSeek) par requete ?,DeepSeek R1 (DeepSeek) : 34.5281 Wh par requete.,DeepSeek R1 (DeepSeek)
+mesure,Quelle est la consommation de l'eau de DeepSeek R1 (DeepSeek) par requete ?,DeepSeek R1 (DeepSeek) : 240.346 mL par requete.,DeepSeek R1 (DeepSeek)
+mesure,Quelle est la consommation de le carbone de DeepSeek R1 (DeepSeek) par requete ?,DeepSeek R1 (DeepSeek) : 20.7169 gCO2e par requete.,DeepSeek R1 (DeepSeek)
+usage,Pour quel niveau de complexite utiliser DeepSeek R1 (DeepSeek) ?,DeepSeek R1 (DeepSeek) correspond au Niveau 3.,DeepSeek R1 (DeepSeek)
+mesure,Quelle est la consommation de l'energie de DeepSeek R1 (DeepSeek) [128k] par requete ?,DeepSeek R1 (DeepSeek) [128k] : 25.6223 Wh par requete.,DeepSeek R1 (DeepSeek) [128k]
+mesure,Quelle est la consommation de l'eau de DeepSeek R1 (DeepSeek) [128k] par requete ?,DeepSeek R1 (DeepSeek) [128k] : 178.354 mL par requete.,DeepSeek R1 (DeepSeek) [128k]
+mesure,Quelle est la consommation de le carbone de DeepSeek R1 (DeepSeek) [128k] par requete ?,DeepSeek R1 (DeepSeek) [128k] : 15.3734 gCO2e par requete.,DeepSeek R1 (DeepSeek) [128k]
+usage,Pour quel niveau de complexite utiliser DeepSeek R1 (DeepSeek) [128k] ?,DeepSeek R1 (DeepSeek) [128k] correspond au Niveau 3.,DeepSeek R1 (DeepSeek) [128k]
+qualite,Quel est le score MMLU de DeepSeek R1 (DeepSeek) [128k] ?,DeepSeek R1 (DeepSeek) [128k] : MMLU = 85.2222.,DeepSeek R1 (DeepSeek) [128k]
+mesure,Quelle est la consommation de l'energie de DeepSeek R1 (DeepSeek) [64k] par requete ?,DeepSeek R1 (DeepSeek) [64k] : 33.9419 Wh par requete.,DeepSeek R1 (DeepSeek) [64k]
+mesure,Quelle est la consommation de l'eau de DeepSeek R1 (DeepSeek) [64k] par requete ?,DeepSeek R1 (DeepSeek) [64k] : 236.266 mL par requete.,DeepSeek R1 (DeepSeek) [64k]
+mesure,Quelle est la consommation de le carbone de DeepSeek R1 (DeepSeek) [64k] par requete ?,DeepSeek R1 (DeepSeek) [64k] : 20.3652 gCO2e par requete.,DeepSeek R1 (DeepSeek) [64k]
+usage,Pour quel niveau de complexite utiliser DeepSeek R1 (DeepSeek) [64k] ?,DeepSeek R1 (DeepSeek) [64k] correspond au Niveau 3.,DeepSeek R1 (DeepSeek) [64k]
+mesure,Quelle est la consommation de l'energie de DeepSeek V3 (Azure) par requete ?,DeepSeek V3 (Azure) : 3.69241 Wh par requete.,DeepSeek V3 (Azure)
+mesure,Quelle est la consommation de l'eau de DeepSeek V3 (Azure) par requete ?,DeepSeek V3 (Azure) : 16.6941 mL par requete.,DeepSeek V3 (Azure)
+mesure,Quelle est la consommation de le carbone de DeepSeek V3 (Azure) par requete ?,DeepSeek V3 (Azure) : 1.2592 gCO2e par requete.,DeepSeek V3 (Azure)
+usage,Pour quel niveau de complexite utiliser DeepSeek V3 (Azure) ?,DeepSeek V3 (Azure) correspond au Niveau 2.,DeepSeek V3 (Azure)
+qualite,Quel est le score MMLU de DeepSeek V3 (Azure) ?,DeepSeek V3 (Azure) : MMLU = 82.,DeepSeek V3 (Azure)
+mesure,Quelle est la consommation de l'energie de DeepSeek V3 (DeepSeek) par requete ?,DeepSeek V3 (DeepSeek) : 7.73811 Wh par requete.,DeepSeek V3 (DeepSeek)
+mesure,Quelle est la consommation de l'eau de DeepSeek V3 (DeepSeek) par requete ?,DeepSeek V3 (DeepSeek) : 53.8641 mL par requete.,DeepSeek V3 (DeepSeek)
+mesure,Quelle est la consommation de le carbone de DeepSeek V3 (DeepSeek) par requete ?,DeepSeek V3 (DeepSeek) : 4.64287 gCO2e par requete.,DeepSeek V3 (DeepSeek)
+usage,Pour quel niveau de complexite utiliser DeepSeek V3 (DeepSeek) ?,DeepSeek V3 (DeepSeek) correspond au Niveau 3.,DeepSeek V3 (DeepSeek)
+qualite,Quel est le score MMLU de DeepSeek V3 (DeepSeek) ?,DeepSeek V3 (DeepSeek) : MMLU = 84.,DeepSeek V3 (DeepSeek)
+mesure,Quelle est la consommation de l'energie de DeepSeek V3.2 par requete ?,DeepSeek V3.2 : 20.8582 Wh par requete.,DeepSeek V3.2
+mesure,Quelle est la consommation de l'eau de DeepSeek V3.2 par requete ?,DeepSeek V3.2 : 145.191 mL par requete.,DeepSeek V3.2
+mesure,Quelle est la consommation de le carbone de DeepSeek V3.2 par requete ?,DeepSeek V3.2 : 12.5149 gCO2e par requete.,DeepSeek V3.2
+usage,Pour quel niveau de complexite utiliser DeepSeek V3.2 ?,DeepSeek V3.2 correspond au Niveau 3.,DeepSeek V3.2
+qualite,Quel est le score MMLU de DeepSeek V3.2 ?,DeepSeek V3.2 : MMLU = 86.,DeepSeek V3.2
+mesure,Quelle est la consommation de l'energie de DeepSeek V3.2 Exp par requete ?,DeepSeek V3.2 Exp : 20.808 Wh par requete.,DeepSeek V3.2 Exp
+mesure,Quelle est la consommation de l'eau de DeepSeek V3.2 Exp par requete ?,DeepSeek V3.2 Exp : 144.842 mL par requete.,DeepSeek V3.2 Exp
+mesure,Quelle est la consommation de le carbone de DeepSeek V3.2 Exp par requete ?,DeepSeek V3.2 Exp : 12.4848 gCO2e par requete.,DeepSeek V3.2 Exp
+usage,Pour quel niveau de complexite utiliser DeepSeek V3.2 Exp ?,DeepSeek V3.2 Exp correspond au Niveau 3.,DeepSeek V3.2 Exp
+qualite,Quel est le score MMLU de DeepSeek V3.2 Exp ?,DeepSeek V3.2 Exp : MMLU = 85.,DeepSeek V3.2 Exp
+mesure,Quelle est la consommation de l'energie de DeepSeek V3.2 Speciale par requete ?,DeepSeek V3.2 Speciale : 15.8648 Wh par requete.,DeepSeek V3.2 Speciale
+mesure,Quelle est la consommation de l'eau de DeepSeek V3.2 Speciale par requete ?,DeepSeek V3.2 Speciale : 110.433 mL par requete.,DeepSeek V3.2 Speciale
+mesure,Quelle est la consommation de le carbone de DeepSeek V3.2 Speciale par requete ?,DeepSeek V3.2 Speciale : 9.51888 gCO2e par requete.,DeepSeek V3.2 Speciale
+usage,Pour quel niveau de complexite utiliser DeepSeek V3.2 Speciale ?,DeepSeek V3.2 Speciale correspond au Niveau 3.,DeepSeek V3.2 Speciale
+qualite,Quel est le score MMLU de DeepSeek V3.2 Speciale ?,DeepSeek V3.2 Speciale : MMLU = 86.,DeepSeek V3.2 Speciale
+mesure,Quelle est la consommation de l'energie de GPT-3.5 Turbo par requete ?,GPT-3.5 Turbo : 1.71771 Wh par requete.,GPT-3.5 Turbo
+mesure,Quelle est la consommation de l'eau de GPT-3.5 Turbo par requete ?,GPT-3.5 Turbo : 7.60549 mL par requete.,GPT-3.5 Turbo
+mesure,Quelle est la consommation de le carbone de GPT-3.5 Turbo par requete ?,GPT-3.5 Turbo : 0.587484 gCO2e par requete.,GPT-3.5 Turbo
+usage,Pour quel niveau de complexite utiliser GPT-3.5 Turbo ?,GPT-3.5 Turbo correspond au Niveau 1.,GPT-3.5 Turbo
+qualite,Quel est le score MMLU de GPT-3.5 Turbo ?,GPT-3.5 Turbo : MMLU = 46.,GPT-3.5 Turbo
+mesure,Quelle est la consommation de l'energie de GPT-4 par requete ?,GPT-4 : 5.53049 Wh par requete.,GPT-4
+mesure,Quelle est la consommation de l'eau de GPT-4 par requete ?,GPT-4 : 24.3732 mL par requete.,GPT-4
+mesure,Quelle est la consommation de le carbone de GPT-4 par requete ?,GPT-4 : 1.89272 gCO2e par requete.,GPT-4
+mesure,Quelle est la consommation de l'energie de GPT-4 Turbo par requete ?,GPT-4 Turbo : 10.5363 Wh par requete.,GPT-4 Turbo
+mesure,Quelle est la consommation de l'eau de GPT-4 Turbo par requete ?,GPT-4 Turbo : 47.6867 mL par requete.,GPT-4 Turbo
+mesure,Quelle est la consommation de le carbone de GPT-4 Turbo par requete ?,GPT-4 Turbo : 3.59258 gCO2e par requete.,GPT-4 Turbo
+usage,Pour quel niveau de complexite utiliser GPT-4 Turbo ?,GPT-4 Turbo correspond au Niveau 1.,GPT-4 Turbo
+qualite,Quel est le score MMLU de GPT-4 Turbo ?,GPT-4 Turbo : MMLU = 69.,GPT-4 Turbo
+mesure,Quelle est la consommation de l'energie de GPT-4.1 par requete ?,GPT-4.1 : 2.9768 Wh par requete.,GPT-4.1
+mesure,Quelle est la consommation de l'eau de GPT-4.1 par requete ?,GPT-4.1 : 13.2242 mL par requete.,GPT-4.1
+mesure,Quelle est la consommation de le carbone de GPT-4.1 par requete ?,GPT-4.1 : 1.01765 gCO2e par requete.,GPT-4.1
+usage,Pour quel niveau de complexite utiliser GPT-4.1 ?,GPT-4.1 correspond au Niveau 2.,GPT-4.1
+qualite,Quel est le score MMLU de GPT-4.1 ?,GPT-4.1 : MMLU = 81.,GPT-4.1
+mesure,Quelle est la consommation de l'energie de GPT-4.1 mini par requete ?,GPT-4.1 mini : 2.21375 Wh par requete.,GPT-4.1 mini
+mesure,Quelle est la consommation de l'eau de GPT-4.1 mini par requete ?,GPT-4.1 mini : 9.97672 mL par requete.,GPT-4.1 mini
+mesure,Quelle est la consommation de le carbone de GPT-4.1 mini par requete ?,GPT-4.1 mini : 0.755284 gCO2e par requete.,GPT-4.1 mini
+usage,Pour quel niveau de complexite utiliser GPT-4.1 mini ?,GPT-4.1 mini correspond au Niveau 2.,GPT-4.1 mini
+qualite,Quel est le score MMLU de GPT-4.1 mini ?,GPT-4.1 mini : MMLU = 78.,GPT-4.1 mini
+mesure,Quelle est la consommation de l'energie de GPT-4.1 nano par requete ?,GPT-4.1 nano : 0.56174 Wh par requete.,GPT-4.1 nano
+mesure,Quelle est la consommation de l'eau de GPT-4.1 nano par requete ?,GPT-4.1 nano : 2.50396 mL par requete.,GPT-4.1 nano
+mesure,Quelle est la consommation de le carbone de GPT-4.1 nano par requete ?,GPT-4.1 nano : 0.191946 gCO2e par requete.,GPT-4.1 nano
+usage,Pour quel niveau de complexite utiliser GPT-4.1 nano ?,GPT-4.1 nano correspond au Niveau 1.,GPT-4.1 nano
+qualite,Quel est le score MMLU de GPT-4.1 nano ?,GPT-4.1 nano : MMLU = 66.,GPT-4.1 nano
+mesure,Quelle est la consommation de l'energie de GPT-4o (Aug) par requete ?,GPT-4o (Aug) : 2.65588 Wh par requete.,GPT-4o (Aug)
+mesure,Quelle est la consommation de l'eau de GPT-4o (Aug) par requete ?,GPT-4o (Aug) : 11.6542 mL par requete.,GPT-4o (Aug)
+mesure,Quelle est la consommation de le carbone de GPT-4o (Aug) par requete ?,GPT-4o (Aug) : 0.909466 gCO2e par requete.,GPT-4o (Aug)
+usage,Pour quel niveau de complexite utiliser GPT-4o (Aug) ?,GPT-4o (Aug) correspond au Niveau 1.,GPT-4o (Aug)
+mesure,Quelle est la consommation de l'energie de GPT-4o (ChatGPT) par requete ?,GPT-4o (ChatGPT) : 1.38106 Wh par requete.,GPT-4o (ChatGPT)
+mesure,Quelle est la consommation de l'eau de GPT-4o (ChatGPT) par requete ?,GPT-4o (ChatGPT) : 6.29142 mL par requete.,GPT-4o (ChatGPT)
+mesure,Quelle est la consommation de le carbone de GPT-4o (ChatGPT) par requete ?,GPT-4o (ChatGPT) : 0.470474 gCO2e par requete.,GPT-4o (ChatGPT)
+usage,Pour quel niveau de complexite utiliser GPT-4o (ChatGPT) ?,GPT-4o (ChatGPT) correspond au Niveau 2.,GPT-4o (ChatGPT)
+qualite,Quel est le score MMLU de GPT-4o (ChatGPT) ?,GPT-4o (ChatGPT) : MMLU = 77.,GPT-4o (ChatGPT)
+mesure,Quelle est la consommation de l'energie de GPT-4o (Mar) par requete ?,GPT-4o (Mar) : 1.59852 Wh par requete.,GPT-4o (Mar)
+mesure,Quelle est la consommation de l'eau de GPT-4o (Mar) par requete ?,GPT-4o (Mar) : 6.65186 mL par requete.,GPT-4o (Mar)
+mesure,Quelle est la consommation de le carbone de GPT-4o (Mar) par requete ?,GPT-4o (Mar) : 0.551232 gCO2e par requete.,GPT-4o (Mar)
+usage,Pour quel niveau de complexite utiliser GPT-4o (Mar) ?,GPT-4o (Mar) correspond au Niveau 2.,GPT-4o (Mar)
+qualite,Quel est le score MMLU de GPT-4o (Mar) ?,GPT-4o (Mar) : MMLU = 80.,GPT-4o (Mar)
+mesure,Quelle est la consommation de l'energie de GPT-4o (May) par requete ?,GPT-4o (May) : 3.2162 Wh par requete.,GPT-4o (May)
+mesure,Quelle est la consommation de l'eau de GPT-4o (May) par requete ?,GPT-4o (May) : 14.1909 mL par requete.,GPT-4o (May)
+mesure,Quelle est la consommation de le carbone de GPT-4o (May) par requete ?,GPT-4o (May) : 1.10051 gCO2e par requete.,GPT-4o (May)
+usage,Pour quel niveau de complexite utiliser GPT-4o (May) ?,GPT-4o (May) correspond au Niveau 1.,GPT-4o (May)
+qualite,Quel est le score MMLU de GPT-4o (May) ?,GPT-4o (May) : MMLU = 74.,GPT-4o (May)
+mesure,Quelle est la consommation de l'energie de GPT-4o (Nov) par requete ?,GPT-4o (Nov) : 2.4513 Wh par requete.,GPT-4o (Nov)
+mesure,Quelle est la consommation de l'eau de GPT-4o (Nov) par requete ?,GPT-4o (Nov) : 10.8668 mL par requete.,GPT-4o (Nov)
+mesure,Quelle est la consommation de le carbone de GPT-4o (Nov) par requete ?,GPT-4o (Nov) : 0.838241 gCO2e par requete.,GPT-4o (Nov)
+usage,Pour quel niveau de complexite utiliser GPT-4o (Nov) ?,GPT-4o (Nov) correspond au Niveau 2.,GPT-4o (Nov)
+qualite,Quel est le score MMLU de GPT-4o (Nov) ?,GPT-4o (Nov) : MMLU = 75.,GPT-4o (Nov)
+mesure,Quelle est la consommation de l'energie de GPT-4o mini par requete ?,GPT-4o mini : 2.39854 Wh par requete.,GPT-4o mini
+mesure,Quelle est la consommation de l'eau de GPT-4o mini par requete ?,GPT-4o mini : 10.7864 mL par requete.,GPT-4o mini
+mesure,Quelle est la consommation de le carbone de GPT-4o mini par requete ?,GPT-4o mini : 0.818575 gCO2e par requete.,GPT-4o mini
+usage,Pour quel niveau de complexite utiliser GPT-4o mini ?,GPT-4o mini correspond au Niveau 1.,GPT-4o mini
+qualite,Quel est le score MMLU de GPT-4o mini ?,GPT-4o mini : MMLU = 65.,GPT-4o mini
+mesure,Quelle est la consommation de l'energie de GPT-5 (high) par requete ?,GPT-5 (high) : 20.6727 Wh par requete.,GPT-5 (high)
+mesure,Quelle est la consommation de l'eau de GPT-5 (high) par requete ?,GPT-5 (high) : 92.2783 mL par requete.,GPT-5 (high)
+mesure,Quelle est la consommation de le carbone de GPT-5 (high) par requete ?,GPT-5 (high) : 7.06248 gCO2e par requete.,GPT-5 (high)
+usage,Pour quel niveau de complexite utiliser GPT-5 (high) ?,GPT-5 (high) correspond au Niveau 3.,GPT-5 (high)
+qualite,Quel est le score MMLU de GPT-5 (high) ?,GPT-5 (high) : MMLU = 87.,GPT-5 (high)
+mesure,Quelle est la consommation de l'energie de GPT-5 (low) par requete ?,GPT-5 (low) : 6.47408 Wh par requete.,GPT-5 (low)
+mesure,Quelle est la consommation de l'eau de GPT-5 (low) par requete ?,GPT-5 (low) : 28.8423 mL par requete.,GPT-5 (low)
+mesure,Quelle est la consommation de le carbone de GPT-5 (low) par requete ?,GPT-5 (low) : 2.21236 gCO2e par requete.,GPT-5 (low)
+usage,Pour quel niveau de complexite utiliser GPT-5 (low) ?,GPT-5 (low) correspond au Niveau 3.,GPT-5 (low)
+qualite,Quel est le score MMLU de GPT-5 (low) ?,GPT-5 (low) : MMLU = 86.,GPT-5 (low)
+mesure,Quelle est la consommation de l'energie de GPT-5 (medium) par requete ?,GPT-5 (medium) : 12.2511 Wh par requete.,GPT-5 (medium)
+mesure,Quelle est la consommation de l'eau de GPT-5 (medium) par requete ?,GPT-5 (medium) : 54.7496 mL par requete.,GPT-5 (medium)
+mesure,Quelle est la consommation de le carbone de GPT-5 (medium) par requete ?,GPT-5 (medium) : 4.1847 gCO2e par requete.,GPT-5 (medium)
+usage,Pour quel niveau de complexite utiliser GPT-5 (medium) ?,GPT-5 (medium) correspond au Niveau 3.,GPT-5 (medium)
+qualite,Quel est le score MMLU de GPT-5 (medium) ?,GPT-5 (medium) : MMLU = 87.,GPT-5 (medium)
+mesure,Quelle est la consommation de l'energie de GPT-5 (minimal) par requete ?,GPT-5 (minimal) : 4.21771 Wh par requete.,GPT-5 (minimal)
+mesure,Quelle est la consommation de l'eau de GPT-5 (minimal) par requete ?,GPT-5 (minimal) : 18.9726 mL par requete.,GPT-5 (minimal)
+mesure,Quelle est la consommation de le carbone de GPT-5 (minimal) par requete ?,GPT-5 (minimal) : 1.43936 gCO2e par requete.,GPT-5 (minimal)
+usage,Pour quel niveau de complexite utiliser GPT-5 (minimal) ?,GPT-5 (minimal) correspond au Niveau 2.,GPT-5 (minimal)
+qualite,Quel est le score MMLU de GPT-5 (minimal) ?,GPT-5 (minimal) : MMLU = 81.,GPT-5 (minimal)
+mesure,Quelle est la consommation de l'energie de GPT-5 mini (high) par requete ?,GPT-5 mini (high) : 11.1072 Wh par requete.,GPT-5 mini (high)
+mesure,Quelle est la consommation de l'eau de GPT-5 mini (high) par requete ?,GPT-5 mini (high) : 49.66 mL par requete.,GPT-5 mini (high)
+mesure,Quelle est la consommation de le carbone de GPT-5 mini (high) par requete ?,GPT-5 mini (high) : 3.79375 gCO2e par requete.,GPT-5 mini (high)
+usage,Pour quel niveau de complexite utiliser GPT-5 mini (high) ?,GPT-5 mini (high) correspond au Niveau 3.,GPT-5 mini (high)
+qualite,Quel est le score MMLU de GPT-5 mini (high) ?,GPT-5 mini (high) : MMLU = 84.,GPT-5 mini (high)
+mesure,Quelle est la consommation de l'energie de GPT-5 mini (medium) par requete ?,GPT-5 mini (medium) : 3.96041 Wh par requete.,GPT-5 mini (medium)
+mesure,Quelle est la consommation de l'eau de GPT-5 mini (medium) par requete ?,GPT-5 mini (medium) : 17.6343 mL par requete.,GPT-5 mini (medium)
+mesure,Quelle est la consommation de le carbone de GPT-5 mini (medium) par requete ?,GPT-5 mini (medium) : 1.35347 gCO2e par requete.,GPT-5 mini (medium)
+usage,Pour quel niveau de complexite utiliser GPT-5 mini (medium) ?,GPT-5 mini (medium) correspond au Niveau 2.,GPT-5 mini (medium)
+qualite,Quel est le score MMLU de GPT-5 mini (medium) ?,GPT-5 mini (medium) : MMLU = 83.,GPT-5 mini (medium)
+mesure,Quelle est la consommation de l'energie de GPT-5 mini (minimal) par requete ?,GPT-5 mini (minimal) : 1.70587 Wh par requete.,GPT-5 mini (minimal)
+mesure,Quelle est la consommation de l'eau de GPT-5 mini (minimal) par requete ?,GPT-5 mini (minimal) : 7.62244 mL par requete.,GPT-5 mini (minimal)
+mesure,Quelle est la consommation de le carbone de GPT-5 mini (minimal) par requete ?,GPT-5 mini (minimal) : 0.582697 gCO2e par requete.,GPT-5 mini (minimal)
+usage,Pour quel niveau de complexite utiliser GPT-5 mini (minimal) ?,GPT-5 mini (minimal) correspond au Niveau 2.,GPT-5 mini (minimal)
+qualite,Quel est le score MMLU de GPT-5 mini (minimal) ?,GPT-5 mini (minimal) : MMLU = 78.,GPT-5 mini (minimal)
+mesure,Quelle est la consommation de l'energie de GPT-5 nano (high) par requete ?,GPT-5 nano (high) : 6.07263 Wh par requete.,GPT-5 nano (high)
+mesure,Quelle est la consommation de l'eau de GPT-5 nano (high) par requete ?,GPT-5 nano (high) : 27.3486 mL par requete.,GPT-5 nano (high)
+mesure,Quelle est la consommation de le carbone de GPT-5 nano (high) par requete ?,GPT-5 nano (high) : 2.07205 gCO2e par requete.,GPT-5 nano (high)
+usage,Pour quel niveau de complexite utiliser GPT-5 nano (high) ?,GPT-5 nano (high) correspond au Niveau 2.,GPT-5 nano (high)
+qualite,Quel est le score MMLU de GPT-5 nano (high) ?,GPT-5 nano (high) : MMLU = 78.,GPT-5 nano (high)
+mesure,Quelle est la consommation de l'energie de GPT-5 nano (medium) par requete ?,GPT-5 nano (medium) : 3.1447 Wh par requete.,GPT-5 nano (medium)
+mesure,Quelle est la consommation de l'eau de GPT-5 nano (medium) par requete ?,GPT-5 nano (medium) : 14.1914 mL par requete.,GPT-5 nano (medium)
+mesure,Quelle est la consommation de le carbone de GPT-5 nano (medium) par requete ?,GPT-5 nano (medium) : 1.0727 gCO2e par requete.,GPT-5 nano (medium)
+usage,Pour quel niveau de complexite utiliser GPT-5 nano (medium) ?,GPT-5 nano (medium) correspond au Niveau 2.,GPT-5 nano (medium)
+qualite,Quel est le score MMLU de GPT-5 nano (medium) ?,GPT-5 nano (medium) : MMLU = 77.,GPT-5 nano (medium)
+mesure,Quelle est la consommation de l'energie de GPT-5 nano (minimal) par requete ?,GPT-5 nano (minimal) : 0.533143 Wh par requete.,GPT-5 nano (minimal)
+mesure,Quelle est la consommation de l'eau de GPT-5 nano (minimal) par requete ?,GPT-5 nano (minimal) : 2.40409 mL par requete.,GPT-5 nano (minimal)
+mesure,Quelle est la consommation de le carbone de GPT-5 nano (minimal) par requete ?,GPT-5 nano (minimal) : 0.181882 gCO2e par requete.,GPT-5 nano (minimal)
+usage,Pour quel niveau de complexite utiliser GPT-5 nano (minimal) ?,GPT-5 nano (minimal) correspond au Niveau 1.,GPT-5 nano (minimal)
+qualite,Quel est le score MMLU de GPT-5 nano (minimal) ?,GPT-5 nano (minimal) : MMLU = 56.,GPT-5 nano (minimal)
+mesure,Quelle est la consommation de l'energie de GPT-5.1 par requete ?,GPT-5.1 : 2.43934 Wh par requete.,GPT-5.1
+mesure,Quelle est la consommation de l'eau de GPT-5.1 par requete ?,GPT-5.1 : 11.2645 mL par requete.,GPT-5.1
+mesure,Quelle est la consommation de le carbone de GPT-5.1 par requete ?,GPT-5.1 : 0.829374 gCO2e par requete.,GPT-5.1
+usage,Pour quel niveau de complexite utiliser GPT-5.1 ?,GPT-5.1 correspond au Niveau 2.,GPT-5.1
+qualite,Quel est le score MMLU de GPT-5.1 ?,GPT-5.1 : MMLU = 80.,GPT-5.1
+mesure,Quelle est la consommation de l'energie de GPT-5.1 (high) par requete ?,GPT-5.1 (high) : 7.3893 Wh par requete.,GPT-5.1 (high)
+mesure,Quelle est la consommation de l'eau de GPT-5.1 (high) par requete ?,GPT-5.1 (high) : 34.1227 mL par requete.,GPT-5.1 (high)
+mesure,Quelle est la consommation de le carbone de GPT-5.1 (high) par requete ?,GPT-5.1 (high) : 2.51236 gCO2e par requete.,GPT-5.1 (high)
+usage,Pour quel niveau de complexite utiliser GPT-5.1 (high) ?,GPT-5.1 (high) correspond au Niveau 3.,GPT-5.1 (high)
+qualite,Quel est le score MMLU de GPT-5.1 (high) ?,GPT-5.1 (high) : MMLU = 87.,GPT-5.1 (high)
+mesure,Quelle est la consommation de l'energie de Gemini 2.5 Flash (Vertex) par requete ?,Gemini 2.5 Flash (Vertex) : 1.84623 Wh par requete.,Gemini 2.5 Flash (Vertex)
+mesure,Quelle est la consommation de l'eau de Gemini 2.5 Flash (Vertex) par requete ?,Gemini 2.5 Flash (Vertex) : 2.53899 mL par requete.,Gemini 2.5 Flash (Vertex)
+mesure,Quelle est la consommation de le carbone de Gemini 2.5 Flash (Vertex) par requete ?,Gemini 2.5 Flash (Vertex) : 0.42648 gCO2e par requete.,Gemini 2.5 Flash (Vertex)
+usage,Pour quel niveau de complexite utiliser Gemini 2.5 Flash (Vertex) ?,Gemini 2.5 Flash (Vertex) correspond au Niveau 2.,Gemini 2.5 Flash (Vertex)
+qualite,Quel est le score MMLU de Gemini 2.5 Flash (Vertex) ?,Gemini 2.5 Flash (Vertex) : MMLU = 82.942.,Gemini 2.5 Flash (Vertex)
+mesure,Quelle est la consommation de l'energie de Gemini 2.5 Pro (AI Studio) par requete ?,Gemini 2.5 Pro (AI Studio) : 2.53186 Wh par requete.,Gemini 2.5 Pro (AI Studio)
+mesure,Quelle est la consommation de l'eau de Gemini 2.5 Pro (AI Studio) par requete ?,Gemini 2.5 Pro (AI Studio) : 3.48189 mL par requete.,Gemini 2.5 Pro (AI Studio)
+mesure,Quelle est la consommation de le carbone de Gemini 2.5 Pro (AI Studio) par requete ?,Gemini 2.5 Pro (AI Studio) : 0.584861 gCO2e par requete.,Gemini 2.5 Pro (AI Studio)
+usage,Pour quel niveau de complexite utiliser Gemini 2.5 Pro (AI Studio) ?,Gemini 2.5 Pro (AI Studio) correspond au Niveau 3.,Gemini 2.5 Pro (AI Studio)
+qualite,Quel est le score MMLU de Gemini 2.5 Pro (AI Studio) ?,Gemini 2.5 Pro (AI Studio) : MMLU = 86.,Gemini 2.5 Pro (AI Studio)
+mesure,Quelle est la consommation de l'energie de Gemini 2.5 Pro (AI_Studio) par requete ?,Gemini 2.5 Pro (AI_Studio) : 2.49254 Wh par requete.,Gemini 2.5 Pro (AI_Studio)
+mesure,Quelle est la consommation de l'eau de Gemini 2.5 Pro (AI_Studio) par requete ?,Gemini 2.5 Pro (AI_Studio) : 3.42781 mL par requete.,Gemini 2.5 Pro (AI_Studio)
+mesure,Quelle est la consommation de le carbone de Gemini 2.5 Pro (AI_Studio) par requete ?,Gemini 2.5 Pro (AI_Studio) : 0.575776 gCO2e par requete.,Gemini 2.5 Pro (AI_Studio)
+usage,Pour quel niveau de complexite utiliser Gemini 2.5 Pro (AI_Studio) ?,Gemini 2.5 Pro (AI_Studio) correspond au Niveau 3.,Gemini 2.5 Pro (AI_Studio)
+mesure,Quelle est la consommation de l'energie de Gemini 2.5 Pro Vertex par requete ?,Gemini 2.5 Pro Vertex : 3.11212 Wh par requete.,Gemini 2.5 Pro Vertex
+mesure,Quelle est la consommation de l'eau de Gemini 2.5 Pro Vertex par requete ?,Gemini 2.5 Pro Vertex : 4.27987 mL par requete.,Gemini 2.5 Pro Vertex
+mesure,Quelle est la consommation de le carbone de Gemini 2.5 Pro Vertex par requete ?,Gemini 2.5 Pro Vertex : 0.718899 gCO2e par requete.,Gemini 2.5 Pro Vertex
+usage,Pour quel niveau de complexite utiliser Gemini 2.5 Pro Vertex ?,Gemini 2.5 Pro Vertex correspond au Niveau 3.,Gemini 2.5 Pro Vertex
+qualite,Quel est le score MMLU de Gemini 2.5 Pro Vertex ?,Gemini 2.5 Pro Vertex : MMLU = 86.,Gemini 2.5 Pro Vertex
+mesure,Quelle est la consommation de l'energie de Grok 3 par requete ?,Grok 3 : 8.76985 Wh par requete.,Grok 3
+mesure,Quelle est la consommation de l'eau de Grok 3 par requete ?,Grok 3 : 29.6596 mL par requete.,Grok 3
+mesure,Quelle est la consommation de le carbone de Grok 3 par requete ?,Grok 3 : 3.37639 gCO2e par requete.,Grok 3
+mesure,Quelle est la consommation de l'energie de Grok 3 Fast par requete ?,Grok 3 Fast : 7.56168 Wh par requete.,Grok 3 Fast
+mesure,Quelle est la consommation de l'eau de Grok 3 Fast par requete ?,Grok 3 Fast : 25.5736 mL par requete.,Grok 3 Fast
+mesure,Quelle est la consommation de le carbone de Grok 3 Fast par requete ?,Grok 3 Fast : 2.91125 gCO2e par requete.,Grok 3 Fast
+usage,Pour quel niveau de complexite utiliser Grok 3 Fast ?,Grok 3 Fast correspond au Niveau 2.,Grok 3 Fast
+qualite,Quel est le score MMLU de Grok 3 Fast ?,Grok 3 Fast : MMLU = 80.,Grok 3 Fast
+mesure,Quelle est la consommation de l'energie de Grok 3 mini Reasoning (high) par requete ?,Grok 3 mini Reasoning (high) : 1.76324 Wh par requete.,Grok 3 mini Reasoning (high)
+mesure,Quelle est la consommation de l'eau de Grok 3 mini Reasoning (high) par requete ?,Grok 3 mini Reasoning (high) : 5.96327 mL par requete.,Grok 3 mini Reasoning (high)
+mesure,Quelle est la consommation de le carbone de Grok 3 mini Reasoning (high) par requete ?,Grok 3 mini Reasoning (high) : 0.678847 gCO2e par requete.,Grok 3 mini Reasoning (high)
+usage,Pour quel niveau de complexite utiliser Grok 3 mini Reasoning (high) ?,Grok 3 mini Reasoning (high) correspond au Niveau 2.,Grok 3 mini Reasoning (high)
+qualite,Quel est le score MMLU de Grok 3 mini Reasoning (high) ?,Grok 3 mini Reasoning (high) : MMLU = 83.,Grok 3 mini Reasoning (high)
+mesure,Quelle est la consommation de l'energie de Grok 3 mini Reasoning (high) Fast par requete ?,Grok 3 mini Reasoning (high) Fast : 1.94273 Wh par requete.,Grok 3 mini Reasoning (high) Fast
+mesure,Quelle est la consommation de l'eau de Grok 3 mini Reasoning (high) Fast par requete ?,Grok 3 mini Reasoning (high) Fast : 6.5703 mL par requete.,Grok 3 mini Reasoning (high) Fast
+mesure,Quelle est la consommation de le carbone de Grok 3 mini Reasoning (high) Fast par requete ?,Grok 3 mini Reasoning (high) Fast : 0.747949 gCO2e par requete.,Grok 3 mini Reasoning (high) Fast
+usage,Pour quel niveau de complexite utiliser Grok 3 mini Reasoning (high) Fast ?,Grok 3 mini Reasoning (high) Fast correspond au Niveau 3.,Grok 3 mini Reasoning (high) Fast
+qualite,Quel est le score MMLU de Grok 3 mini Reasoning (high) Fast ?,Grok 3 mini Reasoning (high) Fast : MMLU = 83.,Grok 3 mini Reasoning (high) Fast
+mesure,Quelle est la consommation de l'energie de Grok 3 mini Reasoning (low) par requete ?,Grok 3 mini Reasoning (low) : 1.54983 Wh par requete.,Grok 3 mini Reasoning (low)
+mesure,Quelle est la consommation de l'eau de Grok 3 mini Reasoning (low) par requete ?,Grok 3 mini Reasoning (low) : 5.24152 mL par requete.,Grok 3 mini Reasoning (low)
+mesure,Quelle est la consommation de le carbone de Grok 3 mini Reasoning (low) par requete ?,Grok 3 mini Reasoning (low) : 0.596685 gCO2e par requete.,Grok 3 mini Reasoning (low)
+mesure,Quelle est la consommation de l'energie de Grok 3 mini Reasoning (low) Fast par requete ?,Grok 3 mini Reasoning (low) Fast : 1.36006 Wh par requete.,Grok 3 mini Reasoning (low) Fast
+mesure,Quelle est la consommation de l'eau de Grok 3 mini Reasoning (low) Fast par requete ?,Grok 3 mini Reasoning (low) Fast : 4.59973 mL par requete.,Grok 3 mini Reasoning (low) Fast
+mesure,Quelle est la consommation de le carbone de Grok 3 mini Reasoning (low) Fast par requete ?,Grok 3 mini Reasoning (low) Fast : 0.523624 gCO2e par requete.,Grok 3 mini Reasoning (low) Fast
+mesure,Quelle est la consommation de l'energie de Grok 4 par requete ?,Grok 4 : 11.0041 Wh par requete.,Grok 4
+mesure,Quelle est la consommation de l'eau de Grok 4 par requete ?,Grok 4 : 37.2159 mL par requete.,Grok 4
+mesure,Quelle est la consommation de le carbone de Grok 4 par requete ?,Grok 4 : 4.23658 gCO2e par requete.,Grok 4
+usage,Pour quel niveau de complexite utiliser Grok 4 ?,Grok 4 correspond au Niveau 3.,Grok 4
+qualite,Quel est le score MMLU de Grok 4 ?,Grok 4 : MMLU = 87.,Grok 4
+mesure,Quelle est la consommation de l'energie de Kimi K2 Thinking par requete ?,Kimi K2 Thinking : 7.00963 Wh par requete.,Kimi K2 Thinking
+mesure,Quelle est la consommation de l'eau de Kimi K2 Thinking par requete ?,Kimi K2 Thinking : 36.9961 mL par requete.,Kimi K2 Thinking
+mesure,Quelle est la consommation de le carbone de Kimi K2 Thinking par requete ?,Kimi K2 Thinking : 2.10289 gCO2e par requete.,Kimi K2 Thinking
+usage,Pour quel niveau de complexite utiliser Kimi K2 Thinking ?,Kimi K2 Thinking correspond au Niveau 3.,Kimi K2 Thinking
+qualite,Quel est le score MMLU de Kimi K2 Thinking ?,Kimi K2 Thinking : MMLU = 85.,Kimi K2 Thinking
+mesure,Quelle est la consommation de l'energie de Llama 3 70B par requete ?,Llama 3 70B : 2.12704 Wh par requete.,Llama 3 70B
+mesure,Quelle est la consommation de l'eau de Llama 3 70B par requete ?,Llama 3 70B : 10.5451 mL par requete.,Llama 3 70B
+mesure,Quelle est la consommation de le carbone de Llama 3 70B par requete ?,Llama 3 70B : 0.667388 gCO2e par requete.,Llama 3 70B
+usage,Pour quel niveau de complexite utiliser Llama 3 70B ?,Llama 3 70B correspond au Niveau 1.,Llama 3 70B
+qualite,Quel est le score MMLU de Llama 3 70B ?,Llama 3 70B : MMLU = 57.,Llama 3 70B
+mesure,Quelle est la consommation de l'energie de Llama 3 8B par requete ?,Llama 3 8B : 0.267477 Wh par requete.,Llama 3 8B
+mesure,Quelle est la consommation de l'eau de Llama 3 8B par requete ?,Llama 3 8B : 1.32571 mL par requete.,Llama 3 8B
+mesure,Quelle est la consommation de le carbone de Llama 3 8B par requete ?,Llama 3 8B : 0.0839388 gCO2e par requete.,Llama 3 8B
+usage,Pour quel niveau de complexite utiliser Llama 3 8B ?,Llama 3 8B correspond au Niveau 1.,Llama 3 8B
+qualite,Quel est le score MMLU de Llama 3 8B ?,Llama 3 8B : MMLU = 41.,Llama 3 8B
+mesure,Quelle est la consommation de l'energie de Llama 3.1 405B Latency Optimized par requete ?,Llama 3.1 405B Latency Optimized : 4.53484 Wh par requete.,Llama 3.1 405B Latency Optimized
+mesure,Quelle est la consommation de l'eau de Llama 3.1 405B Latency Optimized par requete ?,Llama 3.1 405B Latency Optimized : 23.1964 mL par requete.,Llama 3.1 405B Latency Optimized
+mesure,Quelle est la consommation de le carbone de Llama 3.1 405B Latency Optimized par requete ?,Llama 3.1 405B Latency Optimized : 1.39216 gCO2e par requete.,Llama 3.1 405B Latency Optimized
+usage,Pour quel niveau de complexite utiliser Llama 3.1 405B Latency Optimized ?,Llama 3.1 405B Latency Optimized correspond au Niveau 1.,Llama 3.1 405B Latency Optimized
+qualite,Quel est le score MMLU de Llama 3.1 405B Latency Optimized ?,Llama 3.1 405B Latency Optimized : MMLU = 73.,Llama 3.1 405B Latency Optimized
+mesure,Quelle est la consommation de l'energie de Llama 3.1 405B Standard par requete ?,Llama 3.1 405B Standard : 15.4823 Wh par requete.,Llama 3.1 405B Standard
+mesure,Quelle est la consommation de l'eau de Llama 3.1 405B Standard par requete ?,Llama 3.1 405B Standard : 78.2193 mL par requete.,Llama 3.1 405B Standard
+mesure,Quelle est la consommation de le carbone de Llama 3.1 405B Standard par requete ?,Llama 3.1 405B Standard : 4.79484 gCO2e par requete.,Llama 3.1 405B Standard
+usage,Pour quel niveau de complexite utiliser Llama 3.1 405B Standard ?,Llama 3.1 405B Standard correspond au Niveau 1.,Llama 3.1 405B Standard
+qualite,Quel est le score MMLU de Llama 3.1 405B Standard ?,Llama 3.1 405B Standard : MMLU = 73.,Llama 3.1 405B Standard
+mesure,Quelle est la consommation de l'energie de Llama 3.1 70B Latency Optimized par requete ?,Llama 3.1 70B Latency Optimized : 1.54578 Wh par requete.,Llama 3.1 70B Latency Optimized
+mesure,Quelle est la consommation de l'eau de Llama 3.1 70B Latency Optimized par requete ?,Llama 3.1 70B Latency Optimized : 7.83555 mL par requete.,Llama 3.1 70B Latency Optimized
+mesure,Quelle est la consommation de le carbone de Llama 3.1 70B Latency Optimized par requete ?,Llama 3.1 70B Latency Optimized : 0.477609 gCO2e par requete.,Llama 3.1 70B Latency Optimized
+usage,Pour quel niveau de complexite utiliser Llama 3.1 70B Latency Optimized ?,Llama 3.1 70B Latency Optimized correspond au Niveau 1.,Llama 3.1 70B Latency Optimized
+qualite,Quel est le score MMLU de Llama 3.1 70B Latency Optimized ?,Llama 3.1 70B Latency Optimized : MMLU = 68.,Llama 3.1 70B Latency Optimized
+mesure,Quelle est la consommation de l'energie de Llama 3.1 70B Standard par requete ?,Llama 3.1 70B Standard : 10.7231 Wh par requete.,Llama 3.1 70B Standard
+mesure,Quelle est la consommation de l'eau de Llama 3.1 70B Standard par requete ?,Llama 3.1 70B Standard : 54.5454 mL par requete.,Llama 3.1 70B Standard
+mesure,Quelle est la consommation de le carbone de Llama 3.1 70B Standard par requete ?,Llama 3.1 70B Standard : 3.30501 gCO2e par requete.,Llama 3.1 70B Standard
+usage,Pour quel niveau de complexite utiliser Llama 3.1 70B Standard ?,Llama 3.1 70B Standard correspond au Niveau 1.,Llama 3.1 70B Standard
+qualite,Quel est le score MMLU de Llama 3.1 70B Standard ?,Llama 3.1 70B Standard : MMLU = 68.,Llama 3.1 70B Standard
+mesure,Quelle est la consommation de l'energie de Llama 3.1 8B par requete ?,Llama 3.1 8B : 0.256523 Wh par requete.,Llama 3.1 8B
+mesure,Quelle est la consommation de l'eau de Llama 3.1 8B par requete ?,Llama 3.1 8B : 1.30195 mL par requete.,Llama 3.1 8B
+mesure,Quelle est la consommation de le carbone de Llama 3.1 8B par requete ?,Llama 3.1 8B : 0.0791893 gCO2e par requete.,Llama 3.1 8B
+usage,Pour quel niveau de complexite utiliser Llama 3.1 8B ?,Llama 3.1 8B correspond au Niveau 1.,Llama 3.1 8B
+qualite,Quel est le score MMLU de Llama 3.1 8B ?,Llama 3.1 8B : MMLU = 48.,Llama 3.1 8B
+mesure,Quelle est la consommation de l'energie de Llama 3.2 11B (Vision) par requete ?,Llama 3.2 11B (Vision) : 0.669187 Wh par requete.,Llama 3.2 11B (Vision)
+mesure,Quelle est la consommation de l'eau de Llama 3.2 11B (Vision) par requete ?,Llama 3.2 11B (Vision) : 3.36744 mL par requete.,Llama 3.2 11B (Vision)
+mesure,Quelle est la consommation de le carbone de Llama 3.2 11B (Vision) par requete ?,Llama 3.2 11B (Vision) : 0.207823 gCO2e par requete.,Llama 3.2 11B (Vision)
+usage,Pour quel niveau de complexite utiliser Llama 3.2 11B (Vision) ?,Llama 3.2 11B (Vision) correspond au Niveau 1.,Llama 3.2 11B (Vision)
+qualite,Quel est le score MMLU de Llama 3.2 11B (Vision) ?,Llama 3.2 11B (Vision) : MMLU = 46.,Llama 3.2 11B (Vision)
+mesure,Quelle est la consommation de l'energie de Llama 3.2 1B par requete ?,Llama 3.2 1B : 0.414604 Wh par requete.,Llama 3.2 1B
+mesure,Quelle est la consommation de l'eau de Llama 3.2 1B par requete ?,Llama 3.2 1B : 2.12556 mL par requete.,Llama 3.2 1B
+mesure,Quelle est la consommation de le carbone de Llama 3.2 1B par requete ?,Llama 3.2 1B : 0.127074 gCO2e par requete.,Llama 3.2 1B
+usage,Pour quel niveau de complexite utiliser Llama 3.2 1B ?,Llama 3.2 1B correspond au Niveau 1.,Llama 3.2 1B
+qualite,Quel est le score MMLU de Llama 3.2 1B ?,Llama 3.2 1B : MMLU = 20.,Llama 3.2 1B
+mesure,Quelle est la consommation de l'energie de Llama 3.2 3B par requete ?,Llama 3.2 3B : 0.669499 Wh par requete.,Llama 3.2 3B
+mesure,Quelle est la consommation de l'eau de Llama 3.2 3B par requete ?,Llama 3.2 3B : 3.42677 mL par requete.,Llama 3.2 3B
+mesure,Quelle est la consommation de le carbone de Llama 3.2 3B par requete ?,Llama 3.2 3B : 0.205438 gCO2e par requete.,Llama 3.2 3B
+usage,Pour quel niveau de complexite utiliser Llama 3.2 3B ?,Llama 3.2 3B correspond au Niveau 1.,Llama 3.2 3B
+qualite,Quel est le score MMLU de Llama 3.2 3B ?,Llama 3.2 3B : MMLU = 35.,Llama 3.2 3B
+mesure,Quelle est la consommation de l'energie de Llama 3.2 90B (Vision) par requete ?,Llama 3.2 90B (Vision) : 4.68446 Wh par requete.,Llama 3.2 90B (Vision)
+mesure,Quelle est la consommation de l'eau de Llama 3.2 90B (Vision) par requete ?,Llama 3.2 90B (Vision) : 23.5791 mL par requete.,Llama 3.2 90B (Vision)
+mesure,Quelle est la consommation de le carbone de Llama 3.2 90B (Vision) par requete ?,Llama 3.2 90B (Vision) : 1.45454 gCO2e par requete.,Llama 3.2 90B (Vision)
+usage,Pour quel niveau de complexite utiliser Llama 3.2 90B (Vision) ?,Llama 3.2 90B (Vision) correspond au Niveau 1.,Llama 3.2 90B (Vision)
+qualite,Quel est le score MMLU de Llama 3.2 90B (Vision) ?,Llama 3.2 90B (Vision) : MMLU = 67.,Llama 3.2 90B (Vision)
+mesure,Quelle est la consommation de l'energie de Llama 3.3 70B par requete ?,Llama 3.3 70B : 1.23656 Wh par requete.,Llama 3.3 70B
+mesure,Quelle est la consommation de l'eau de Llama 3.3 70B par requete ?,Llama 3.3 70B : 6.33202 mL par requete.,Llama 3.3 70B
+mesure,Quelle est la consommation de le carbone de Llama 3.3 70B par requete ?,Llama 3.3 70B : 0.379323 gCO2e par requete.,Llama 3.3 70B
+usage,Pour quel niveau de complexite utiliser Llama 3.3 70B ?,Llama 3.3 70B correspond au Niveau 1.,Llama 3.3 70B
+qualite,Quel est le score MMLU de Llama 3.3 70B ?,Llama 3.3 70B : MMLU = 71.,Llama 3.3 70B
+mesure,Quelle est la consommation de l'energie de Llama 4 Maverick par requete ?,Llama 4 Maverick : 0.205873 Wh par requete.,Llama 4 Maverick
+mesure,Quelle est la consommation de l'eau de Llama 4 Maverick par requete ?,Llama 4 Maverick : 1.05133 mL par requete.,Llama 4 Maverick
+mesure,Quelle est la consommation de le carbone de Llama 4 Maverick par requete ?,Llama 4 Maverick : 0.0632767 gCO2e par requete.,Llama 4 Maverick
+usage,Pour quel niveau de complexite utiliser Llama 4 Maverick ?,Llama 4 Maverick correspond au Niveau 2.,Llama 4 Maverick
+qualite,Quel est le score MMLU de Llama 4 Maverick ?,Llama 4 Maverick : MMLU = 81.,Llama 4 Maverick
+mesure,Quelle est la consommation de l'energie de Llama 4 Scout par requete ?,Llama 4 Scout : 0.250813 Wh par requete.,Llama 4 Scout
+mesure,Quelle est la consommation de l'eau de Llama 4 Scout par requete ?,Llama 4 Scout : 1.28281 mL par requete.,Llama 4 Scout
+mesure,Quelle est la consommation de le carbone de Llama 4 Scout par requete ?,Llama 4 Scout : 0.0770041 gCO2e par requete.,Llama 4 Scout
+usage,Pour quel niveau de complexite utiliser Llama 4 Scout ?,Llama 4 Scout correspond au Niveau 2.,Llama 4 Scout
+qualite,Quel est le score MMLU de Llama 4 Scout ?,Llama 4 Scout : MMLU = 75.,Llama 4 Scout
+mesure,Quelle est la consommation de l'energie de Mistral Large 2 (AWS) par requete ?,Mistral Large 2 (AWS) : 8.9992 Wh par requete.,Mistral Large 2 (AWS)
+mesure,Quelle est la consommation de l'eau de Mistral Large 2 (AWS) par requete ?,Mistral Large 2 (AWS) : 47.2579 mL par requete.,Mistral Large 2 (AWS)
+mesure,Quelle est la consommation de le carbone de Mistral Large 2 (AWS) par requete ?,Mistral Large 2 (AWS) : 2.71003 gCO2e par requete.,Mistral Large 2 (AWS)
+usage,Pour quel niveau de complexite utiliser Mistral Large 2 (AWS) ?,Mistral Large 2 (AWS) correspond au Niveau 1.,Mistral Large 2 (AWS)
+qualite,Quel est le score MMLU de Mistral Large 2 (AWS) ?,Mistral Large 2 (AWS) : MMLU = 68.,Mistral Large 2 (AWS)
+mesure,Quelle est la consommation de l'energie de Mistral Large 2 (Azure) par requete ?,Mistral Large 2 (Azure) : 5.2805 Wh par requete.,Mistral Large 2 (Azure)
+mesure,Quelle est la consommation de l'eau de Mistral Large 2 (Azure) par requete ?,Mistral Large 2 (Azure) : 24.0598 mL par requete.,Mistral Large 2 (Azure)
+mesure,Quelle est la consommation de le carbone de Mistral Large 2 (Azure) par requete ?,Mistral Large 2 (Azure) : 1.79881 gCO2e par requete.,Mistral Large 2 (Azure)
+usage,Pour quel niveau de complexite utiliser Mistral Large 2 (Azure) ?,Mistral Large 2 (Azure) correspond au Niveau 1.,Mistral Large 2 (Azure)
+qualite,Quel est le score MMLU de Mistral Large 2 (Azure) ?,Mistral Large 2 (Azure) : MMLU = 70.,Mistral Large 2 (Azure)
+mesure,Quelle est la consommation de l'energie de Mistral Large 2 (Nov) par requete ?,Mistral Large 2 (Nov) : 5.10796 Wh par requete.,Mistral Large 2 (Nov)
+mesure,Quelle est la consommation de l'eau de Mistral Large 2 (Nov) par requete ?,Mistral Large 2 (Nov) : 17.4174 mL par requete.,Mistral Large 2 (Nov)
+mesure,Quelle est la consommation de le carbone de Mistral Large 2 (Nov) par requete ?,Mistral Large 2 (Nov) : 1.80209 gCO2e par requete.,Mistral Large 2 (Nov)
+usage,Pour quel niveau de complexite utiliser Mistral Large 2 (Nov) ?,Mistral Large 2 (Nov) correspond au Niveau 2.,Mistral Large 2 (Nov)
+mesure,Quelle est la consommation de l'energie de Mistral Medium 3 par requete ?,Mistral Medium 3 : 6.27874 Wh par requete.,Mistral Medium 3
+mesure,Quelle est la consommation de l'eau de Mistral Medium 3 par requete ?,Mistral Medium 3 : 28.4245 mL par requete.,Mistral Medium 3
+mesure,Quelle est la consommation de le carbone de Mistral Medium 3 par requete ?,Mistral Medium 3 : 2.14081 gCO2e par requete.,Mistral Medium 3
+usage,Pour quel niveau de complexite utiliser Mistral Medium 3 ?,Mistral Medium 3 correspond au Niveau 2.,Mistral Medium 3
+qualite,Quel est le score MMLU de Mistral Medium 3 ?,Mistral Medium 3 : MMLU = 76.,Mistral Medium 3
+mesure,Quelle est la consommation de l'energie de Mistral NeMo par requete ?,Mistral NeMo : 0.60166 Wh par requete.,Mistral NeMo
+mesure,Quelle est la consommation de l'eau de Mistral NeMo par requete ?,Mistral NeMo : 2.37312 mL par requete.,Mistral NeMo
+mesure,Quelle est la consommation de le carbone de Mistral NeMo par requete ?,Mistral NeMo : 0.208859 gCO2e par requete.,Mistral NeMo
+usage,Pour quel niveau de complexite utiliser Mistral NeMo ?,Mistral NeMo correspond au Niveau 1.,Mistral NeMo
+qualite,Quel est le score MMLU de Mistral NeMo ?,Mistral NeMo : MMLU = 40.,Mistral NeMo
+mesure,Quelle est la consommation de l'energie de Mistral Small (Feb) par requete ?,Mistral Small (Feb) : 0.814729 Wh par requete.,Mistral Small (Feb)
+mesure,Quelle est la consommation de l'eau de Mistral Small (Feb) par requete ?,Mistral Small (Feb) : 3.16608 mL par requete.,Mistral Small (Feb)
+mesure,Quelle est la consommation de le carbone de Mistral Small (Feb) par requete ?,Mistral Small (Feb) : 0.283325 gCO2e par requete.,Mistral Small (Feb)
+usage,Pour quel niveau de complexite utiliser Mistral Small (Feb) ?,Mistral Small (Feb) correspond au Niveau 1.,Mistral Small (Feb)
+qualite,Quel est le score MMLU de Mistral Small (Feb) ?,Mistral Small (Feb) : MMLU = 42.,Mistral Small (Feb)
+mesure,Quelle est la consommation de l'energie de o1 par requete ?,o1 : 12.5046 Wh par requete.,o1
+mesure,Quelle est la consommation de l'eau de o1 par requete ?,o1 : 56.5443 mL par requete.,o1
+mesure,Quelle est la consommation de le carbone de o1 par requete ?,o1 : 4.26429 gCO2e par requete.,o1
+usage,Pour quel niveau de complexite utiliser o1 ?,o1 correspond au Niveau 3.,o1
+qualite,Quel est le score MMLU de o1 ?,o1 : MMLU = 84.,o1
+mesure,Quelle est la consommation de l'energie de o1-mini par requete ?,o1-mini : 1.48218 Wh par requete.,o1-mini
+mesure,Quelle est la consommation de l'eau de o1-mini par requete ?,o1-mini : 5.24786 mL par requete.,o1-mini
+mesure,Quelle est la consommation de le carbone de o1-mini par requete ?,o1-mini : 0.52086 gCO2e par requete.,o1-mini
+usage,Pour quel niveau de complexite utiliser o1-mini ?,o1-mini correspond au Niveau 2.,o1-mini
+qualite,Quel est le score MMLU de o1-mini ?,o1-mini : MMLU = 74.,o1-mini
+mesure,Quelle est la consommation de l'energie de o3 par requete ?,o3 : 5.1526 Wh par requete.,o3
+mesure,Quelle est la consommation de l'eau de o3 par requete ?,o3 : 22.7282 mL par requete.,o3
+mesure,Quelle est la consommation de le carbone de o3 par requete ?,o3 : 1.76318 gCO2e par requete.,o3
+usage,Pour quel niveau de complexite utiliser o3 ?,o3 correspond au Niveau 3.,o3
+qualite,Quel est le score MMLU de o3 ?,o3 : MMLU = 85.,o3
+mesure,Quelle est la consommation de l'energie de o3-mini par requete ?,o3-mini : 2.21037 Wh par requete.,o3-mini
+mesure,Quelle est la consommation de l'eau de o3-mini par requete ?,o3-mini : 9.86853 mL par requete.,o3-mini
+mesure,Quelle est la consommation de le carbone de o3-mini par requete ?,o3-mini : 0.755115 gCO2e par requete.,o3-mini
+usage,Pour quel niveau de complexite utiliser o3-mini ?,o3-mini correspond au Niveau 2.,o3-mini
+qualite,Quel est le score MMLU de o3-mini ?,o3-mini : MMLU = 79.,o3-mini
+mesure,Quelle est la consommation de l'energie de o3-mini (high) par requete ?,o3-mini (high) : 5.31559 Wh par requete.,o3-mini (high)
+mesure,Quelle est la consommation de l'eau de o3-mini (high) par requete ?,o3-mini (high) : 23.8156 mL par requete.,o3-mini (high)
+mesure,Quelle est la consommation de le carbone de o3-mini (high) par requete ?,o3-mini (high) : 1.81505 gCO2e par requete.,o3-mini (high)
+usage,Pour quel niveau de complexite utiliser o3-mini (high) ?,o3-mini (high) correspond au Niveau 2.,o3-mini (high)
+qualite,Quel est le score MMLU de o3-mini (high) ?,o3-mini (high) : MMLU = 80.,o3-mini (high)
+mesure,Quelle est la consommation de l'energie de o3-pro par requete ?,o3-pro : 30.9285 Wh par requete.,o3-pro
+mesure,Quelle est la consommation de l'eau de o3-pro par requete ?,o3-pro : 137.155 mL par requete.,o3-pro
+mesure,Quelle est la consommation de le carbone de o3-pro par requete ?,o3-pro : 10.5757 gCO2e par requete.,o3-pro
+usage,Pour quel niveau de complexite utiliser o3-pro ?,o3-pro correspond au Niveau 3.,o3-pro
+mesure,Quelle est la consommation de l'energie de o4-mini (high) par requete ?,o4-mini (high) : 5.33614 Wh par requete.,o4-mini (high)
+mesure,Quelle est la consommation de l'eau de o4-mini (high) par requete ?,o4-mini (high) : 23.7889 mL par requete.,o4-mini (high)
+mesure,Quelle est la consommation de le carbone de o4-mini (high) par requete ?,o4-mini (high) : 1.82332 gCO2e par requete.,o4-mini (high)
+usage,Pour quel niveau de complexite utiliser o4-mini (high) ?,o4-mini (high) correspond au Niveau 3.,o4-mini (high)
+qualite,Quel est le score MMLU de o4-mini (high) ?,o4-mini (high) : MMLU = 83.,o4-mini (high)
+comparaison,Quel est le modele le plus sobre en energie ?,Llama 4 Maverick (0.205873 Wh par requete).,global
+comparaison,Quel est le modele le plus gourmand en energie ?,DeepSeek R1 (DeepSeek) (34.5281 Wh par requete).,global
+comparaison,Quel est l'ecart de consommation entre le plus sobre et le plus gourmand ?,DeepSeek R1 (DeepSeek) consomme environ 168x plus que Llama 4 Maverick.,global
+recommandation,Quel modele recommander pour le Niveau 1 ?,Llama 3.1 8B : le plus sobre du Niveau 1 (0.256523 Wh).,Niveau 1
+recommandation,Quel modele recommander pour le Niveau 2 ?,Llama 4 Maverick : le plus sobre du Niveau 2 (0.205873 Wh).,Niveau 2
+recommandation,Quel modele recommander pour le Niveau 3 ?,Grok 3 mini Reasoning (high) Fast : le plus sobre du Niveau 3 (1.94273 Wh).,Niveau 3
