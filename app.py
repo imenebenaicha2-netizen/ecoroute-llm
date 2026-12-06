@@ -46,16 +46,13 @@ EXEMPLE = (
 # Données
 # ---------------------------------------------------------------
 def trouver_csv():
-    """Cherche le CSV du hackathon dans le dossier du projet."""
-    for pattern in ("master_environmental_dataset*.csv",
-                    os.path.join("dataset", "master_environmental_dataset*.csv"),
-                    os.path.join("dataset", "*.csv")):
-        found = glob.glob(os.path.join(HERE, pattern))
-        if found:
-            return found[0]
-    return None
-
-
+    """Cherche le CSV du hackathon : prend le plus gros fichier non vide."""
+    candidats = []
+    for pattern in ("*.csv", os.path.join("dataset", "*.csv")):
+        for f in glob.glob(os.path.join(HERE, pattern)):
+            if os.path.getsize(f) > 1000:
+                candidats.append(f)
+    return max(candidats, key=os.path.getsize) if candidats else None
 @st.cache_resource(show_spinner="Chargement du jeu de données...")
 def charger_catalogue(path: str) -> Catalog:
     return Catalog(path)
