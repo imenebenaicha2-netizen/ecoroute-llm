@@ -1,0 +1,8 @@
+from greenprompt_core import Catalog, optimize, compress_prompt
+
+catalog = Catalog("master_environmental_dataset_clean (1).csv")   # une seule fois au démarrage
+
+catalog.models()                       # GET /models
+compress_prompt(prompt, 0.6, query)    # compression seule
+optimize(catalog, prompt, query="…",   # pipeline complet
+         max_quality_loss_pct=20, objective="energy")   # "energy" | "carbon" | "water"
